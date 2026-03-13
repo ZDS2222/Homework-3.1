@@ -3,8 +3,6 @@ string Client, Product, Street;
 double Price;
 int House;
 
-Console.WriteLine("Hello World!");
-
 Console.WriteLine("Add Order Info:");
 
 for (int i = 1; i <= 3; i++)
