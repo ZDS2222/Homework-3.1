@@ -1,0 +1,14 @@
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\bin\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.exe
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\bin\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.deps.json
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\bin\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.runtimeconfig.json
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\bin\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.dll
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\bin\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.pdb
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.AssemblyInfoInputs.cache
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.AssemblyInfo.cs
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.csproj.CoreCompileInputs.cache
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.dll
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\refint\Homework 2.1 Dmytro Zadvornyi.dll
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.pdb
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\Homework 2.1 Dmytro Zadvornyi.genruntimeconfig.cache
+C:\Users\zds56\source\repos\Homework 2.1 Dmytro Zadvornyi\obj\Debug\net9.0\ref\Homework 2.1 Dmytro Zadvornyi.dll
